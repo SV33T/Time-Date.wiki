@@ -1,8 +1,14 @@
-Welcome to the Time-Date wiki!
+/*/////////////////////////
+                        ///
+Автор - CSV33T          ///
+Версия - 0.01           ///
+Дата - 03.02.2018       ///
+                        ///
+*//////////////////////////
 
-#include "stdafx.h"
-#include <iostream>
-#include <conio.h> // Консольная библиотека
+#include "stdafx.h"`
+#include <iostream>`
+#include <conio.h>`
 
 using namespace std;
 
